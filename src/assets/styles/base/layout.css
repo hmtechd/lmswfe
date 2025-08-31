@@ -1,0 +1,23 @@
+html,
+body {
+  @apply flex flex-col min-h-screen;
+}
+
+#app_header {
+  @apply flex flex-row justify-between gap-4;
+}
+#app_footer {
+  @apply flex flex-row justify-between gap-4;
+}
+#app_main {
+  @apply flex flex-row flex-1 gap-4;
+}
+#app_main_content {
+  @apply flex flex-col flex-1;
+}
+#app_sidebar_left {
+  @apply flex flex-col gap-4;
+}
+#app_sidebar_right {
+  @apply flex flex-col gap-4;
+}
